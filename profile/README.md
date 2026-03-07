@@ -9,9 +9,10 @@ Projeto Integrador do grupo 09 - Senac EAD
 - 🌐 **Links externos** - Outros links para ferramentas externas.
 
 ## 🚀 Projetos em Destaque  
+- [🛬 Landing Page](https://ludoloca.github.io/LudoLoca/) - Apresentação.
 - [📂 Client](https://github.com/LudoLoca/LudoLocaClient) – Frontend.  
 - [📂 API](https://github.com/LudoLoca/LudoLocaApi) – Backend.  
-- [📂 Meta](https://github.com/organizacao/projeto3) – Junção dos projetos.  
+- [📂 Meta](https://github.com/LudoLoca/LudoLocaMeta) – Junção dos projetos.  
 
 ## 🛠️ Tecnologias que usamos  
 - 🎨 **Frontend:** HTML | CSS | Javascript  
